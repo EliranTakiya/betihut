@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="מדריך בטיחות ודיווח על אירועים">
+  <title>מרכז הבטיחות</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">דילוג לתוכן</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#main"><span aria-hidden="true">✓</span> מרכז הבטיחות</a>
+      <nav aria-label="ניווט ראשי">
+        <a href="#guide">מדריך הבטיחות</a>
+        <a href="#report">דיווח על אירוע</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">מרכז הבטיחות</p>
+          <h1 id="title">עשרת הדיברות<br>בבטיחות<span>.</span></h1>
+          <p class="intro">עשרה כללים שכדאי לזכור בכל יום עבודה.</p>
+          <div class="actions">
+            <a class="button primary" href="#guide">פתיחת המדריך</a>
+            <a class="button outline" href="#report">דיווח על אירוע</a>
+          </div>
+        </div>
+        <div class="hero-art"><img src="assets/180.png" alt="דמות עם קסדת בטיחות וחרוטי אזהרה"></div>
+      </div>
+    </section>
+    <section id="guide" class="wrap guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">מדריך הבטיחות</h2>
+      <noscript>יש להפעיל JavaScript כדי לפתוח את המדריך.</noscript>
+      <div class="reader">
+        <div class="reader-tools">
+          <label for="slide-select">מעבר לעמוד</label>
+          <select id="slide-select"></select>
+        </div>
+        <article class="slide" aria-labelledby="slide-title">
+          <h3 id="slide-title" tabindex="-1"></h3>
+          <div class="slide-columns">
+            <div id="slide-body"></div>
+            <div id="slide-images" class="slide-images"></div>
+          </div>
+        </article>
+        <div class="reader-footer">
+          <button id="previous" type="button">הקודם</button>
+          <span id="position" role="status"></span>
+          <button id="next" type="button">הבא</button>
+        </div>
+      </div>
+    </section>
+    <section id="report" class="wrap report" aria-labelledby="report-title">
+      <div>
+        <h2 id="report-title">דיווח על אירוע</h2>
+        <p>טופס הדיווח ייפתח לאחר שיוגדרו השדות ויעד השליחה.</p>
+      </div>
+      <span class="status">בשלב הכנה</span>
+    </section>
+  </main>
+  <footer class="wrap footer"><a href="#main">חזרה לראש הדף</a></footer>
+</body>
+</html>
